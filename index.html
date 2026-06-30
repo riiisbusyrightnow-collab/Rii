@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>rii's website ♡</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+header{
+    width:100%;
+    height:250px;
+
+    background-image:url("pink banner.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 20px rgba(255,182,217,0.6);
+}
+
+/* Soft overlay to make pfp pop */
+
+header::before{
+    content:"";
+
+    position:absolute;
+    inset:0;
+
+    background:rgba(179, 177, 177, 0.25);
+
+    z-index:1;
+}
+
+/* Profile Picture */
+
+.pfp{
+    position:absolute;
+
+    left:40px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:190px;
+    height:190px;
+
+    border-radius:50%;
+    object-fit:cover;
+
+    border:5px solid white;
+
+    z-index:2;
+
+    box-shadow:
+        0 0 20px #ffffff,
+        0 0 35px #d8c2cf,
+        0 0 55px #c7a6b8;
+}
+
+/* Name */
+
+.profile-name{
+    position:absolute;
+
+    left:250px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:rgb(255,220,235);
+
+    font-size:32px;
+    font-weight:bold;
+
+    z-index:2;
+
+    text-shadow:
+        0 0 10px rgba(0,0,0,0.5),
+        0 0 20px rgba(0,0,0,0.3);
+}
+
+body{
+    min-height:100vh;
+
+    background-image:url("cute check box notebook.jpg");
+    background-repeat:repeat;
+    background-size:auto;
+
+    font-family:Arial, sans-serif;
+}
+
+header{
+    width:100%;
+    height:250px;
+
+    background-image:url("pink banner.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    position:relative;
+
+    box-shadow:0 5px 20px rgba(255,182,217,0.6);
+}
+
+/* Profile Picture */
+
+.pfp{
+    position:absolute;
+
+    left:40px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:190px;
+    height:190px;
+
+    border-radius:50%;
+    object-fit:cover;
+
+    border:5px solid white;
+
+    box-shadow:
+        0 0 15px #d8c2cf,
+        0 0 30px #d8c2cf,
+        0 0 45px #c7a6b8;
+}
+
+/* Optional Name */
+
+.profile-name{
+    position:absolute;
+
+    left:250px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:rgb(227, 9, 107);
+    font-size:32px;
+    font-weight:bold;
+
+    text-shadow:
+        0 0 10px rgba(0,0,0,0.4);
+}
+
+.container{
+    max-width:900px;
+
+    margin:30px auto;
+    padding:25px;
+
+    background:rgba(255,255,255,0.92);
+
+    border-radius:20px;
+
+    box-shadow:8px 8px 0 #ffc4dd;
+}
+
+h1{
+    text-align:center;
+    color:rgb(217,106,162);
+
+    margin-bottom:15px;
+}
+
+p{
+    color:rgb(217,106,162);
+    margin-bottom:10px;
+    line-height:1.5;
+}
+
+/* Spotify */
+
+.spotify{
+    width:100%;
+
+    margin:20px 0;
+
+    border:3px solid #ffc4dd;
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:6px 6px 0 #ffd6e7;
+}
+
+/* Bottom Row */
+
+.bottom-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+
+    margin-top:25px;
+}
+
+/* Discord */
+
+.discord-tag{
+    display:inline-block;
+
+    padding:12px 18px;
+
+    background:#ffe6f1;
+    border:2px solid #ffc4dd;
+    border-radius:15px;
+
+    color:#d96aa2;
+    font-weight:bold;
+
+    box-shadow:
+        0 0 10px #ff69b4,
+        0 0 20px #ff69b4,
+        0 0 30px #ff69b4;
+}
+
+/* Sticker */
+
+.sticker{
+    width:220px;
+    height:auto;
+
+    transition:0.3s;
+}
+
+.sticker:hover{
+    transform:scale(1.05);
+}
+footer{
+    width:100%;
+
+    margin-top:30px;
+    padding:20px;
+
+    text-align:center;
+
+    color:#200110;
+
+    background:rgba(218, 46, 140, 0.85);
+
+    border-top:3px solid #ee89b3;
+
+    box-shadow:
+        0 -5px 15px rgba(24, 0, 12, 0.4);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <img class="pfp" src="pink girl.jpg" alt="Profile Picture">
+
+    <div class="profile-name">
+        rii ♡
+    </div>
+
+</header>
+
+<div class="container">
+
+    <h1>*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚</h1>
+
+    <p>♡𝓗𝓮𝔂𝔂</p>
+
+    <div class="spotify">
+        <iframe
+            style="border-radius:12px"
+            src="https://open.spotify.com/embed/track/1dgGz86ucJX54K5oVndiHI?utm_source=generator"
+            width="100%"
+            height="152"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <p>Im rii, contact me on discord to talk! Hope we get along :)</p>
+
+    <p>Im a teen girl with lots of dreams and i hope we can get through this journey together.
+    </p>
+
+    <p>DM to get a custom profile like this one ⋆｡‧˚ʚ🍓ɞ˚‧｡⋆</p>
+    <p>Priv insta acc : who.is.ri_1</p>
+
+    <div class="bottom-row">
+
+        <div class="discord-tag">
+             Discord: @rizzistani
+        </div>
+    
+
+        <img class="sticker" src="0027-sakura.gif" alt="Sakura Sticker">
+
+    </div>
+
+</div>
+<footer>
+    ⋆｡‧˚ʚ🍓ɞ˚‧｡⋆
+    <br>
+    currently surviving and listening to music
+    <br>
+    ♡ 2026 ♡
+</footer>
+
+</body>
+</html>
